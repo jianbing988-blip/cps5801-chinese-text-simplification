@@ -1,0 +1,11 @@
+/.venv/
+/.cache/
+/models/
+/outputs/
+/data/raw/mcts/
+/data/processed/
+/data/annotations/
+__pycache__/
+*.py[cod]
+*.log
+.env

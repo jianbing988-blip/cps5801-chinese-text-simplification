@@ -1,0 +1,21 @@
+{
+  "run": "formal_test_20261119_181525_2b4bed3f",
+  "verified_sources": 357,
+  "paired_outputs": {
+    "plain": 357,
+    "fact_aware": 357
+  },
+  "sum_generation_seconds": 935.7,
+  "wall_seconds_through_last_generation": 988.18,
+  "load_seconds": 4.102,
+  "peak_pytorch_mib": 2971.8,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "empty": {
+    "plain": 0,
+    "fact_aware": 0
+  },
+  "token_limit": {
+    "plain": 0,
+    "fact_aware": 0
+  }
+}

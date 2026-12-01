@@ -1,0 +1,3200 @@
+{
+  "A_source_ids": [
+    "mcts.test.0001",
+    "mcts.test.0008",
+    "mcts.test.0015",
+    "mcts.test.0022",
+    "mcts.test.0030",
+    "mcts.test.0037",
+    "mcts.test.0044",
+    "mcts.test.0051",
+    "mcts.test.0059",
+    "mcts.test.0066",
+    "mcts.test.0073",
+    "mcts.test.0080",
+    "mcts.test.0088",
+    "mcts.test.0095",
+    "mcts.test.0102",
+    "mcts.test.0109",
+    "mcts.test.0117",
+    "mcts.test.0124",
+    "mcts.test.0131",
+    "mcts.test.0139",
+    "mcts.test.0146",
+    "mcts.test.0153",
+    "mcts.test.0160",
+    "mcts.test.0168",
+    "mcts.test.0175",
+    "mcts.test.0182",
+    "mcts.test.0189",
+    "mcts.test.0197",
+    "mcts.test.0204",
+    "mcts.test.0211",
+    "mcts.test.0218",
+    "mcts.test.0226",
+    "mcts.test.0233",
+    "mcts.test.0240",
+    "mcts.test.0248",
+    "mcts.test.0255",
+    "mcts.test.0262",
+    "mcts.test.0269",
+    "mcts.test.0277",
+    "mcts.test.0284",
+    "mcts.test.0291",
+    "mcts.test.0298",
+    "mcts.test.0306",
+    "mcts.test.0313",
+    "mcts.test.0320",
+    "mcts.test.0327",
+    "mcts.test.0335",
+    "mcts.test.0342",
+    "mcts.test.0349",
+    "mcts.test.0357"
+  ],
+  "B_source_ids": [
+    "mcts.test.0001",
+    "mcts.test.0008",
+    "mcts.test.0015",
+    "mcts.test.0022",
+    "mcts.test.0030",
+    "mcts.test.0037",
+    "mcts.test.0044",
+    "mcts.test.0051",
+    "mcts.test.0059",
+    "mcts.test.0066",
+    "mcts.test.0073",
+    "mcts.test.0080",
+    "mcts.test.0088",
+    "mcts.test.0095",
+    "mcts.test.0102",
+    "mcts.test.0109",
+    "mcts.test.0117",
+    "mcts.test.0124",
+    "mcts.test.0131",
+    "mcts.test.0139",
+    "mcts.test.0146",
+    "mcts.test.0153",
+    "mcts.test.0160",
+    "mcts.test.0168",
+    "mcts.test.0175",
+    "mcts.test.0182",
+    "mcts.test.0189",
+    "mcts.test.0197",
+    "mcts.test.0204",
+    "mcts.test.0211",
+    "mcts.test.0218",
+    "mcts.test.0226",
+    "mcts.test.0233",
+    "mcts.test.0240",
+    "mcts.test.0248",
+    "mcts.test.0255",
+    "mcts.test.0262",
+    "mcts.test.0269",
+    "mcts.test.0277",
+    "mcts.test.0284",
+    "mcts.test.0291",
+    "mcts.test.0298",
+    "mcts.test.0306",
+    "mcts.test.0313",
+    "mcts.test.0320",
+    "mcts.test.0327",
+    "mcts.test.0335",
+    "mcts.test.0342",
+    "mcts.test.0349",
+    "mcts.test.0357"
+  ],
+  "paired_bootstrap": {
+    "replicates": 10000,
+    "seed": 20261118
+  },
+  "raters": {
+    "A": [
+      {
+        "source_id": "mcts.test.0349",
+        "condition": "plain",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0124",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0182",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0240",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0073",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0313",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0001",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0022",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": true
+      },
+      {
+        "source_id": "mcts.test.0102",
+        "condition": "plain",
+        "fact_labels": [
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0022",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0182",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0088",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0269",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0066",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0277",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0160",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0015",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "O",
+          "P"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0160",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0226",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0262",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0030",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0204",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0059",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0197",
+        "condition": "plain",
+        "fact_labels": [
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0080",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0015",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0320",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0037",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0277",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0059",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0291",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0189",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0153",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0066",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0197",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0189",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0327",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0139",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0211",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0298",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0051",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0044",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0262",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0088",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0233",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0080",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0117",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0320",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0117",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0109",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0168",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0306",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0124",
+        "condition": "plain",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0335",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0153",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0255",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0139",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0306",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0044",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0218",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0349",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0342",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0037",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0284",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0357",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0327",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0248",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0240",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0357",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0233",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0146",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "O"
+        ],
+        "scores": {
+          "completeness": 1,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0313",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0095",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0131",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0131",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0051",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0109",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "O"
+        ],
+        "scores": {
+          "completeness": 1,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0218",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0255",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0073",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0204",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0008",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0175",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0211",
+        "condition": "plain",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0030",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0284",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0335",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 2,
+          "readability": 2
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0248",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0298",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0001",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0175",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0102",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0008",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0269",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0226",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0168",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0146",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0095",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0291",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0342",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      }
+    ],
+    "B": [
+      {
+        "source_id": "mcts.test.0218",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0131",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0277",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0117",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0131",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0117",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0248",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0146",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 5,
+          "simplicity": 5,
+          "readability": 5
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0160",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0102",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0277",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0073",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "O",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0001",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0320",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0291",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0291",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0088",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0088",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0015",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0357",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0233",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0320",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0160",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0189",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0248",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0102",
+        "condition": "plain",
+        "fact_labels": [
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0059",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0357",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0030",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0233",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0306",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0189",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0146",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0001",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0175",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0059",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0262",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0044",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0175",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0044",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0335",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0204",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0204",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0073",
+        "condition": "plain",
+        "fact_labels": [
+          "O",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0306",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0015",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "O",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0218",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0030",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0335",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0262",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0022",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": true
+      },
+      {
+        "source_id": "mcts.test.0066",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0327",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0197",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0313",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0080",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0095",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0269",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0095",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0349",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 5,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0153",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0284",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0298",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0109",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0022",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0153",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 3
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0008",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0342",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0168",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0284",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0255",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0080",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0037",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0051",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0226",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0051",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "O"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0037",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0269",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0255",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0240",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0226",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0211",
+        "condition": "plain",
+        "fact_labels": [
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 4,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0139",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0124",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0008",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0109",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0240",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "O",
+          "O"
+        ],
+        "scores": {
+          "completeness": 2,
+          "faithfulness": 4,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0168",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "P",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0211",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0182",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0342",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0197",
+        "condition": "plain",
+        "fact_labels": [
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0124",
+        "condition": "plain",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0327",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P",
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0182",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": true
+      },
+      {
+        "source_id": "mcts.test.0066",
+        "condition": "fact_aware",
+        "fact_labels": [
+          "P",
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 2,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0313",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "P"
+        ],
+        "scores": {
+          "completeness": 5,
+          "faithfulness": 5,
+          "simplicity": 4,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0139",
+        "condition": "plain",
+        "fact_labels": [
+          "A",
+          "A"
+        ],
+        "scores": {
+          "completeness": 3,
+          "faithfulness": 2,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0298",
+        "condition": "plain",
+        "fact_labels": [
+          "P",
+          "A",
+          "P"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 3,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      },
+      {
+        "source_id": "mcts.test.0349",
+        "condition": "plain",
+        "fact_labels": [
+          "A"
+        ],
+        "scores": {
+          "completeness": 4,
+          "faithfulness": 3,
+          "simplicity": 5,
+          "readability": 4
+        },
+        "has_unsupported_addition": false
+      }
+    ]
+  }
+}

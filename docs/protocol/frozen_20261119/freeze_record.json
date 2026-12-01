@@ -1,0 +1,15 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-19T18:15:12+08:00",
+  "config_sha256": "1f539e0b1beff0965002ed273b2897f53a2259a44e8072792eb7ee27d03e0975",
+  "protocol_file": "docs/protocol/frozen_20261119/experiment_protocol.md",
+  "protocol_sha256": "e8f0411cfb65d0f790043ce7a0e2f81b9970987b53a4592ebf4286bf2a643fe8",
+  "audit_file": "docs/protocol/frozen_20261119/human_audit_plan.json",
+  "audit_sha256": "ef0d66aac74d2688d3259f2bda73a35622829b1832524c007d644be7f2d3f55e",
+  "rubric_file": "docs/protocol/frozen_20261119/rating_rubric.md",
+  "rubric_sha256": "123db44c8bad05f6b55516ff513f96832b0b09f598d2af74e0e54ce3e07d9455",
+  "hardware": "RTX 3060 Laptop",
+  "reviewed_by": "Project author (identity withheld)",
+  "original_config_sha256": "e3e18db56df0e1746280e3404a8fe50f6a24db34d1eef056ce8d0c8a1cd38e06",
+  "original_protocol_sha256": "7752c4131a95b084cea999d9418c537fe3660461f831f3a60e23217c4f5d6d8a"
+}

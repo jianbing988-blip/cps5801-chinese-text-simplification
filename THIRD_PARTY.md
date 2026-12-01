@@ -1,0 +1,6 @@
+# Third Party Sources
+
+- **MCTS** was introduced by Chong et al. in LREC-COLING 2024. The release fetches the official data files and checks the recorded SHA-256 of each file. [Paper and data repository](https://aclanthology.org/2024.lrec-main.969/) · [Pinned README](https://raw.githubusercontent.com/blcuicall/mcts/0cae0aa45381b738c00a18af68e2c36156382160/README.md)
+- **Qwen2.5-1.5B-Instruct** is obtained from the pinned Qwen Team model repository under its upstream Apache-2.0 license. [Pinned model release](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/tree/989aa7980e4cf806f80c7fef2b1adb7bc71aa306)
+- **EASSE SARI** numerical functions were adapted from `easse/sari.py` at revision `71eb56343b2d0866d8da222fcaa7e40e3d0577c8`. The October 2026 adaptation removes the unused preprocessing import and normalization wrappers. The numerical functions and GPL-3.0 notice are retained in `development/src/third_party/`. [Upstream repository and license](https://raw.githubusercontent.com/feralvam/easse/71eb56343b2d0866d8da222fcaa7e40e3d0577c8/LICENSE) · [EASSE paper](https://aclanthology.org/D19-3009/)
+- **SacreBLEU 2.5.1** supplies corpus BLEU. [SacreBLEU paper](https://aclanthology.org/W18-6319/)

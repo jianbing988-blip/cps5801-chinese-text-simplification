@@ -1,0 +1,50 @@
+{
+  "run": "outputs/formal_test_20261119_181525_2b4bed3f",
+  "source_selection": "all 357 test rows in official order",
+  "output_sha256": "f1d1bd6b9d215161e993544aee638df0b3b10650be1eadf84ed9a4605ac42d4d",
+  "tokenization": "one non-whitespace Unicode code point per token; original text unchanged; no lowercase or normalization",
+  "sari_variant": "EASSE corpus macro n-gram aggregation, 1-4 grams, five references, deletion F1, 0-100",
+  "bleu_signature": "nrefs:5|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+  "sacrebleu_version": "2.5.1",
+  "summary": [
+    {
+      "condition": "source",
+      "sources": 357,
+      "sari_add": 0.0,
+      "sari_keep": 74.6380296402103,
+      "sari_delete": 0.0,
+      "sari": 24.879343213403434,
+      "bleu": 89.91786653431753,
+      "mean_character_ratio": 1.0,
+      "empty_outputs": 0,
+      "numeric_surface_warning_outputs": 0,
+      "token_limit_flags": 0
+    },
+    {
+      "condition": "plain",
+      "sources": 357,
+      "sari_add": 7.112667696961697,
+      "sari_keep": 64.7609112111473,
+      "sari_delete": 52.00133670763514,
+      "sari": 41.29163853858138,
+      "bleu": 68.85771441497985,
+      "mean_character_ratio": 0.7340017241133935,
+      "empty_outputs": 0,
+      "numeric_surface_warning_outputs": 63,
+      "token_limit_flags": 0
+    },
+    {
+      "condition": "fact_aware",
+      "sources": 357,
+      "sari_add": 6.55100683312046,
+      "sari_keep": 63.99520911506544,
+      "sari_delete": 52.53167020488604,
+      "sari": 41.02596205102398,
+      "bleu": 67.69221592857875,
+      "mean_character_ratio": 0.7132533736364822,
+      "empty_outputs": 0,
+      "numeric_surface_warning_outputs": 68,
+      "token_limit_flags": 0
+    }
+  ]
+}

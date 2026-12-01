@@ -1,0 +1,123 @@
+{
+  "primary_effect": {
+    "rater": "A",
+    "contrast": "fact_aware_minus_plain",
+    "unit": "percentage_points",
+    "resampling_unit": "paired_source",
+    "sources": 50,
+    "source_fact_units": 121,
+    "estimate": -9.090909090909092,
+    "percentile_95_interval": [
+      -18.3206106870229,
+      0.0
+    ],
+    "replicates": 10000,
+    "seed": 20261118,
+    "numpy_version": "2.5.3"
+  },
+  "agreement": {
+    "fact_labels": {
+      "agreed": 203,
+      "total": 242,
+      "cohen_kappa": 0.6968782117163412
+    },
+    "completeness": {
+      "agreed": 35,
+      "total": 100,
+      "quadratic_weighted_kappa": 0.4683924650410263
+    },
+    "faithfulness": {
+      "agreed": 35,
+      "total": 100,
+      "quadratic_weighted_kappa": 0.20064535054268118
+    },
+    "simplicity": {
+      "agreed": 70,
+      "total": 100,
+      "quadratic_weighted_kappa": 0.7357759379954201
+    },
+    "readability": {
+      "agreed": 85,
+      "total": 100,
+      "quadratic_weighted_kappa": 0.2088607594936709
+    }
+  },
+  "groups": [
+    {
+      "group": "full",
+      "role": "A",
+      "condition": "plain",
+      "outputs": 50,
+      "source_fact_units": 121,
+      "facts": {
+        "P": 44,
+        "O": 11,
+        "A": 66
+      },
+      "unsupported_outputs": 0,
+      "mean_scores": {
+        "completeness": 3.14,
+        "faithfulness": 3.56,
+        "simplicity": 3.88,
+        "readability": 4.02
+      }
+    },
+    {
+      "group": "full",
+      "role": "A",
+      "condition": "fact_aware",
+      "outputs": 50,
+      "source_fact_units": 121,
+      "facts": {
+        "P": 33,
+        "O": 5,
+        "A": 83
+      },
+      "unsupported_outputs": 1,
+      "mean_scores": {
+        "completeness": 3.04,
+        "faithfulness": 3.38,
+        "simplicity": 3.9,
+        "readability": 3.96
+      }
+    },
+    {
+      "group": "full",
+      "role": "B",
+      "condition": "plain",
+      "outputs": 50,
+      "source_fact_units": 121,
+      "facts": {
+        "P": 51,
+        "O": 10,
+        "A": 60
+      },
+      "unsupported_outputs": 0,
+      "mean_scores": {
+        "completeness": 3.84,
+        "faithfulness": 3.66,
+        "simplicity": 4.02,
+        "readability": 4
+      }
+    },
+    {
+      "group": "full",
+      "role": "B",
+      "condition": "fact_aware",
+      "outputs": 50,
+      "source_fact_units": 121,
+      "facts": {
+        "P": 43,
+        "O": 4,
+        "A": 74
+      },
+      "unsupported_outputs": 2,
+      "mean_scores": {
+        "completeness": 3.82,
+        "faithfulness": 3.46,
+        "simplicity": 4.12,
+        "readability": 3.96
+      }
+    }
+  ]
+}

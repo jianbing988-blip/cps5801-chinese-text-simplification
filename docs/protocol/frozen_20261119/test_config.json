@@ -1,0 +1,27 @@
+{
+  "stage": "formal_test_evaluation",
+  "dataset": "MCTS",
+  "split": "test",
+  "data_file": "data/processed/mcts_20261014/test.jsonl",
+  "data_sha256": "cee0de6a56b61d389c468762177bfd11d906596029ff06d07a0fb028f1735aa1",
+  "selection": "all_in_original_order",
+  "sample_count": 357,
+  "model_directory": "models/Qwen2.5-1.5B-Instruct",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "weight_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "seed": 20261019,
+  "max_input_tokens": 2048,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "num_beams": 1,
+  "repetition_penalty": 1.0,
+  "quantization": "bfloat16_no_quantization",
+  "cpu_threads": 1,
+  "attention_implementation": "eager",
+  "system_prompt": "你是中文文本简化助手。准确理解用户给出的原句，遵循要求输出中文。",
+  "prompts": {
+    "plain": "请将下面的中文原句改写得更简单、更容易理解，保留原意，不添加原文没有的信息。只输出简化后的句子，不要解释或添加标题。\n\n原句：{source}",
+    "fact_aware": "请将下面的中文原句改写得更简单、更容易理解，保留原意，不添加原文没有的信息。按以下顺序完成：先识别人名、地名、机构、时间、数字、否定、条件和因果等关键事实；再简化词语和句子结构；最后对照原句检查这些事实，修正遗漏或改变。只输出最终简化后的句子，不要输出事实清单、检查过程、解释或标题。\n\n原句：{source}"
+  }
+}

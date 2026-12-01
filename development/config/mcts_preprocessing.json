@@ -1,0 +1,15 @@
+{
+  "dataset": "MCTS",
+  "repository": "https://github.com/blcuicall/mcts",
+  "paper": "https://aclanthology.org/2024.lrec-main.969/",
+  "snapshot_commit": "0cae0aa45381b738c00a18af68e2c36156382160",
+  "raw_directory": "data/raw/mcts",
+  "checksum_manifest": "data/raw/mcts_checksums.sha256",
+  "expected_counts": {"dev": 366, "test": 357},
+  "references_per_source": 5,
+  "preview_dev_rows": 3,
+  "transformation": "lossless_line_alignment_to_jsonl",
+  "semantic_normalization": false,
+  "deduplication": false,
+  "tokenization": false
+}
